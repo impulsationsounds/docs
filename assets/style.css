@@ -1,0 +1,25 @@
+@font-face{font-family:Inter;src:url(Inter.ttf);font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+html{background:#000;color-scheme:dark}
+body{margin:0 auto;max-width:46rem;padding:3.5rem 1.5rem 5rem;font:400 1rem/1.65 Inter,system-ui,sans-serif;color:#dcd8e6}
+.logo{display:block;width:16rem;max-width:75%;margin-bottom:4rem}
+.logo img{display:block;width:100%}
+h1,h2,h3{color:#fff;margin:0;line-height:1.15;letter-spacing:-.02em}
+h1{font-size:clamp(1.9rem,6vw,2.75rem);font-weight:800;text-wrap:balance}
+.sub{margin:.6rem 0 0;color:#a59db8}
+a{color:#b595fc}
+a:focus-visible{outline:2px solid #b595fc;outline-offset:4px;border-radius:4px}
+.manual{display:inline-block;margin-top:1.75rem;padding:.7rem 1.2rem;border-radius:6px;background:#7a3bff;color:#fff;font-weight:600;text-decoration:none}
+.manual:hover{background:#8d56ff}
+section{margin-top:3rem;padding-top:2.25rem;border-top:1px solid #2c2440}
+h2{font-size:1.6rem;font-weight:800;font-variant-numeric:tabular-nums}
+h3{font-size:1rem;font-weight:700;color:#ff7a45;letter-spacing:0;margin:1.6rem 0 .5rem}
+p{margin:1rem 0 0}
+ul{margin:0;padding-left:1.2rem}
+li{margin-bottom:.6rem}
+li::marker{color:#7a3bff}
+.devices{list-style:none;padding:0;margin:3rem 0 0;border-top:1px solid #2c2440}
+.devices li{margin:0;border-bottom:1px solid #2c2440}
+.devices a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1.5rem;padding:1.3rem 0;color:#fff;font-size:1.2rem;font-weight:700;text-decoration:none}
+.devices a:hover{color:#b595fc}
+.devices span{color:#a59db8;font-size:1rem;font-weight:400;font-variant-numeric:tabular-nums}

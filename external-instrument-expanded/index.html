@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>External Instrument Expanded release notes - Impulsation Sounds</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="logo" href="../"><img src="../assets/logo.svg" alt="Impulsation Sounds" width="615" height="50"></a>
+<h1>External Instrument Expanded</h1>
+<p class="sub">Release notes. Latest version: 1.1.0</p>
+<section id="v1.1.0">
+<h2>1.1.0</h2>
+<h3>New</h3>
+<ul>
+<li>More devices on one track, for example one on each chain of a rack: a clip name can now hold a sound for each device. Click Assign sound to clip in each device. &quot;I1-Virus Lead I2-Moog Bass&quot; selects Virus Lead in the first device and Moog Bass in the second. Before, each Assign replaced the sound of the other device. The devices are numbered from the top chain down, up to 9. If you change the order of the chains, assign again. Your existing clip names still work. With one device on the track, clip names stay as they were.</li>
+</ul>
+</section>
+<section id="v1.0.7">
+<h2>1.0.7</h2>
+<h3>Improved</h3>
+<ul>
+<li>Works together with the Poly Step Sequencer: a clip name can start with a sequence number, for example &quot;S01-Virus Lead&quot; or &quot;S1-01 S2-05-Virus Lead&quot;. The device finds the sound by the rest of the name. Assign sound to clip and renaming a sound keep the sequence number.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Clips in the Arrangement didn&#x27;t switch to the sound in their name, except sometimes the first clip. Clips in the Session View did.</li>
+</ul>
+</section>
+<section id="v1.0.6">
+<h2>1.0.6</h2>
+<h3>Fixed</h3>
+<ul>
+<li>Audio From could end up on the first input in the list instead of the input stored in your instrument or sound. This could happen when you selected an instrument in a newly added device. The device now checks that the stored input is really selected, and selects it again if it isn&#x27;t.</li>
+<li>When a device loads, the numbers next to MIDI To and Audio From no longer change the saved MIDI To and Audio From settings. In the first 2 seconds after loading, the device ignores changes to these numbers (also from MIDI, a rack macro or automation).</li>
+</ul>
+</section>
+<section id="v1.0.5">
+<h2>1.0.5</h2>
+<h3>New</h3>
+<ul>
+<li>Instruments: the new Duplicate button adds a copy of the selected instrument right below it. A number at the end of the name goes up by one (&quot;Virus 2&quot; becomes &quot;Virus 3&quot;), other names get &quot;copy&quot; added. Then change the routing or Gate and press Update.</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>New (Instruments and Sounds) adds the new entry right below the selected one, not at the end of the list. The entries below it move down one position. If you select instruments or sounds by number (MIDI, rack macro or automation), check those numbers after you add an entry.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Push shows &quot;off&quot; and &quot;on&quot; for the Send button, not &quot;val1&quot; and &quot;val2&quot;.</li>
+</ul>
+</section>
+<section id="v1.0.4">
+<h2>1.0.4</h2>
+<h3>Improved</h3>
+<ul>
+<li>Switching sounds is much faster, mainly in sets with many External Instrument Expanded devices. A sound on the same instrument (same MIDI To and Audio From) now switches at once.</li>
+<li>When many tracks switch to a sound on another instrument at the same moment (for example at a scene launch), Live no longer freezes until all of them are done. The devices switch one after the other, and Live keeps drawing in between. Changing MIDI To or Audio From still takes Live some time, more in big sets: sounds that stay on the same instrument switch fastest.</li>
+<li>Sets with many External Instrument Expanded devices load faster.</li>
+<li>Less load on Live while it plays: following clips named after a sound (Session and Arrangement) uses much less of Live&#x27;s time.</li>
+<li>Bounce (real time), Session: less load on Live while it records.</li>
+</ul>
+</section>
+<section id="v1.0.3">
+<h2>1.0.3</h2>
+<h3>New</h3>
+<ul>
+<li>Audio interface latency (I/O). Ableton&#x27;s own External Instrument automatically makes up for your audio interface&#x27;s latency, but Max for Live can&#x27;t read it from Live. You now enter it once with the new I/O button under Latency: one value for every External Instrument Expanded, in every set. Find it in Live&#x27;s Settings (Cmd+, on Mac, Ctrl+, on Windows) &gt; Audio &gt; Overall Latency. While it isn&#x27;t set, a window asks for it when you add the device. Latency is now only your synth&#x27;s own delay, like External Instrument&#x27;s Hardware Latency. If you had added your interface latency to Latency by hand, take it out again and enter it under I/O instead.</li>
+<li>The Sounds name field follows your settings. When you pick another instrument or change Bank or Program, it shows the matching name (for example &quot;Prophet 0/1 P12&quot;), ready for New. Sounds you named yourself keep their name.</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>New and Update use the name you typed in the name field, without having to press Return first. Update renames the selected entry (and the clips named after a sound) when you typed a new name.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Names with numbers lost their leading zeros: &quot;Pad 004&quot; became &quot;Pad 4&quot;.</li>
+</ul>
+</section>
+<section id="v1.0.2">
+<h2>1.0.2</h2>
+<h3>Improved</h3>
+<ul>
+<li>The device is now a single file: everything it needs is inside &quot;External Instrument Expanded.amxd&quot;. When you update, delete the old &quot;ExternalInstrumentExpanded.js&quot; from the device&#x27;s folder.</li>
+</ul>
+</section>
+<section id="v1.0.1">
+<h2>1.0.1</h2>
+<h3>New</h3>
+<ul>
+<li>Sounds. A second list next to Instruments that stores every setting: MIDI To, Audio From, Gate, Gain, Latency, Bank MSB, Bank LSB and Program with their on/off switches. Use them for sounds of your different synths: recalling a sound switches to its synth and sends its bank and program. Sounds belong to one device: they are saved with your Live set (or with a preset of the device), and a newly loaded device starts without sounds. The Sound number next to the name field can be mapped to MIDI or a rack macro.</li>
+<li>Assign sound to clip. Names the selected clip on this track after the selected sound. When a clip with a sound&#x27;s name starts playing on this track (Session or Arrangement), the device switches to that sound and sends its bank and program. When you rename a sound, the clips on this track with its name are renamed too.</li>
+<li>Fold. The small &lt; button next to &quot;Instruments&quot; hides the routing and the Instrument controls to make the device smaller; &gt; shows them again. Every device you load or reload afterwards starts folded or unfolded the same way.</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>Snapshots are now called Instruments. Your snapshots, their file and your MIDI or macro mappings keep working.</li>
+<li>Bounce (real time) moved under the Sounds controls.</li>
+</ul>
+</section>
+<section id="v1.0.0">
+<h2>1.0.0</h2>
+<p>First release.</p>
+<ul>
+<li>MIDI To: send to any MIDI port or track, on any channel.</li>
+<li>Audio From: play any audio interface input or track through the device, with Gain, meters and a Gate that removes hiss or hum between notes.</li>
+<li>The MIDI To and Audio From choices each have a number next to them that you can map to MIDI or a rack macro.</li>
+<li>Latency: enter your synth&#x27;s delay, and Live plays the rest of your set that much later so the synth sounds in time.</li>
+<li>Program Change: Bank MSB, Bank LSB and Program, each with an on/off switch. They are sent when you change them, or with the Send button.</li>
+<li>Snapshots: store MIDI To, Audio From and Gate, and recall them with a click or a mappable number. Drag to reorder, type a name to rename. Snapshots are shared by every Live set that uses the device.</li>
+<li>Bounce (real time): Live can&#x27;t bounce or freeze a track that plays an external synth. Session and Arrangement record the synth in real time to a new audio track.</li>
+</ul>
+</section>
+</body>
+</html>

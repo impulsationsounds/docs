@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poly Step Sequencer release notes - Impulsation Sounds</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="logo" href="../"><img src="../assets/logo.svg" alt="Impulsation Sounds" width="615" height="50"></a>
+<h1>Poly Step Sequencer</h1>
+<p class="sub">Release notes. Latest version: 0.90.1</p>
+<a class="manual" href="manual.pdf">Open the manual (PDF)</a>
+<section id="v0.90.1">
+<h2>0.90.1</h2>
+<h3>Fixed</h3>
+<ul>
+<li>Clips in the Arrangement didn&#x27;t switch to the sequence in their name. Clips in the Session View did.</li>
+</ul>
+</section>
+<section id="v0.90.0">
+<h2>0.90.0</h2>
+<h3>New</h3>
+<ul>
+<li>Scale button: switch the scale on or off. Off plays the notes as you entered them, and Transpose and the keys in Key mode move them in semitones. Scale is off in a new device. In sets from an older version it is on, so they sound the same.</li>
+<li>Racks: use one sequencer per chain. Push controls the sequencer on the selected chain. The up and down arrows on Push go to the previous or next chain that has a sequencer with Push on.</li>
+<li>Assign works with up to 9 sequencers on one track. Click Assign in each one: &quot;S1-01 S2-05-&quot; in a clip name starts sequence 1 in the first sequencer and sequence 5 in the second.</li>
+<li>Push: the left and right arrows nudge the sequence. During Rec and Overdub they go to the previous or next step.</li>
+<li>Push: the new Speed bank has /2, *2, Slow and Fast. Turn a knob to Go to use it once. Don&#x27;t map or automate these four: they change your notes.</li>
+<li>Push: the new Loop bank sets the start and end of the loop in bars and steps.</li>
+<li>Cmd+A (Ctrl+A) selects all notes in the editor.</li>
+<li>License.txt with the terms of use.</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>Push: during Rec and Overdub only Step Size, Advance and Record or Overdub are on the knobs. The other knobs come back when you stop.</li>
+<li>Push: steps after the end of the loop that have notes are now pale green. These notes are kept, but don&#x27;t play.</li>
+<li>Push: Key Reset Each moved from the Scale bank to knob 8 of the Trig bank.</li>
+<li>Push: when you disconnect Push and connect it again, the device finds it.</li>
+<li>When a sequence is full, an edit that doesn&#x27;t fit changes nothing and shows a message.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>The Drop MIDI field is gone, because it didn&#x27;t work in Live. To import a MIDI file, put it in a clip in Live, select the clip and click Get Clip.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Live&#x27;s Undo didn&#x27;t always bring your notes back after Rec.</li>
+<li>Key mode: a sequence could play in the wrong octave or key after you opened a set again or switched sequences. Each sequence now keeps its own reference key, saved with the set.</li>
+<li>Push: with sequencers on more than one chain of a rack, your edits changed all of them.</li>
+<li>Clip Rec didn&#x27;t always write the device&#x27;s output to the clip when you recorded with Push.</li>
+</ul>
+</section>
+<section id="v0.80.2">
+<h2>0.80.2</h2>
+<h3>New</h3>
+<ul>
+<li>Push 3: tap Select to switch Push mode on or off while the track of the device is selected. You can also use Push Mode, knob 7 of the Trig bank.</li>
+<li>Length locks: hold a step on Push and turn Step Len, or drag the end of a note in the editor, to lock its length.</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>Push 3: turn Step Len without holding a step to change the length of all notes in the sequence. Notes with a locked length don&#x27;t change. Before, the knob only set the length of new notes. Notes from your existing sets are not locked, so set a length by hand to protect it.</li>
+<li>Push 3: steps with locked values are now yellow instead of blue.</li>
+<li>The device no longer writes log files. You can delete &quot;Poly Step Sequencer Push Log.txt&quot; and &quot;Poly Step Sequencer Rec Log.txt&quot; from the device&#x27;s folder.</li>
+<li>The manual has clearer Push instructions.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>When you saved a Live set with Push switched on, the device didn&#x27;t take over the pads after you opened the set again.</li>
+</ul>
+</section>
+<section id="v0.80.1">
+<h2>0.80.1</h2>
+<h3>Improved</h3>
+<ul>
+<li>The device is now one file: everything it needs is inside &quot;Poly Step Sequencer.amxd&quot;. You no longer need the three .js files. Coming from 0.80.0? Replace the old .amxd, then delete PolyStepSeq.js, PolyStepSeqView.js and PolyStepSeqThemes.js from the device&#x27;s folder.</li>
+<li>The manual describes the new installation.</li>
+</ul>
+</section>
+<section id="v0.80.0">
+<h2>0.80.0</h2>
+<p>First release. You need Ableton Live 12.2 or later with Max for Live (Max 9). Keep the three .js files in the same folder as the .amxd: the device doesn&#x27;t work without them. Installation and all functions are explained in &quot;Poly Step Sequencer Manual.pdf&quot;.</p>
+<h3>New</h3>
+<ul>
+<li>32 sequences per device, each with its own notes and loop, up to 1024 notes per sequence. They are saved with your Live set.</li>
+<li>Note editor that works like Live&#x27;s clip editor, in the device and in a separate window (Edit). Copy and paste notes between sequences.</li>
+<li>Step input: record notes and chords step by step with Rec, or add them to the existing notes with Overdub.</li>
+<li>Play Mode Song follows Live&#x27;s transport. Play Mode Key plays the sequence while you hold a key and transposes it to that key, with up to 8 voices.</li>
+<li>Root, Scale and Transpose keep the notes in your scale. The device can also follow the scale of your Live set.</li>
+<li>Per step: velocity, condition (for example 1:2 or 50%), Fill, ratchet, CC values, and values for a parameter in Live that you choose (Map).</li>
+<li>Shuffle, Gate, Nudge, and buttons to halve or double the speed.</li>
+<li>Random makes a new sequence in the genre you choose.</li>
+<li>Clips: drop a MIDI file on the device, copy notes from a Live clip (Get Clip) or to one (Put Clip), or record the device&#x27;s output into a Session clip (Clip Rec).</li>
+<li>Assign puts the sequence number in the name of a clip (S01-Sound Name). The device switches to that sequence when the clip starts.</li>
+<li>Push 3: steps, 15 stored chords, a keyboard in your scale and bars 1 to 8 on the pads and buttons. Record, Shift + Record (Overdub), Shift (Note Lock), Duplicate, Delete and Double Loop work on the sequence.</li>
+</ul>
+</section>
+</body>
+</html>
