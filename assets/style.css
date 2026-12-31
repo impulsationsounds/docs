@@ -12,6 +12,8 @@ a:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:4px}
 .links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
 .button{display:inline-block;padding:.7rem 1.2rem;border-radius:6px;background:#7a3bff;color:#fff;font-weight:600;text-decoration:none}
 .button:hover{background:#8d56ff}
+.button.second{background:#ff7a45;color:#000}
+.button.second:hover{background:#ff9468}
 section{margin-top:3rem;padding-top:2.25rem;border-top:1px solid #2e2e2e}
 h2{font-size:1.6rem;font-weight:800;font-variant-numeric:tabular-nums}
 h3{font-size:1rem;font-weight:700;letter-spacing:0;margin:1.6rem 0 .5rem}
