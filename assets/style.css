@@ -23,6 +23,8 @@ li::marker{color:#8a8a8a}
 .devices li{margin:0;border-bottom:1px solid #2e2e2e}
 .devices li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.9rem 1.5rem;padding:1.1rem 0}
 .devices h2{font-size:1.15rem;font-weight:700;letter-spacing:-.01em}
+.devices h2 a{text-decoration:none}
+.devices h2 a:hover{text-decoration:underline;text-underline-offset:.25em}
 .devices h2 span{margin-left:.5rem;color:#a0a0a0;font-size:1rem;font-weight:400;letter-spacing:0}
 .devices nav{display:flex;gap:.6rem}
 .devices .button{padding:.5rem .95rem;font-size:.95rem}
